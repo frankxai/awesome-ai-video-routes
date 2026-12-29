@@ -1,5 +1,9 @@
 # Awesome AI video routes
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank and a white robot hold a strip of film up to the window and mark a frame">
+</p>
+
 The ways to make video with Claude, mapped: native features, MCP connectors, model APIs, apps, open-weight models and full pipelines. Each route says what it costs, what plan it needs, what it can't do, and how sure we are.
 
 <!-- generated:counts -->
