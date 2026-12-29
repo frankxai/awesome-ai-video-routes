@@ -238,3 +238,5 @@ Add or correct a route in `data/routes.json` with a source URL, an evidence leve
 ## Licence
 
 [CC0 1.0](LICENSE). Linked projects keep their own licences.
+
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
