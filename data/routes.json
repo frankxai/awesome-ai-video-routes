@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-10-20",
+  "verifiedOn": "2026-12-29",
   "families": {
     "native": "Claude makes it with no third-party account: the output is code, rendered by Claude or by a free local tool.",
     "connector": "Claude calls a hosted service through an MCP connector. The service generates or edits and bills its own credits.",
@@ -32,16 +32,16 @@
         "realistic-footage",
         "people"
       ],
-      "howFromClaude": "In claude.ai, ask for a Motion animation, edit it in chat or in the editor, then Export > MP4.",
-      "access": "Beta on Team and Enterprise plans. On by default for Team; Enterprise owners turn it on under Organization settings > Artifacts.",
+      "howFromClaude": "In claude.ai, ask for a Motion animation, edit it in chat or in the editor, then Share > Export > MP4 or GIF.",
+      "access": "Team and Enterprise plans. On by default for Team; for most Enterprise organisations it turns on by default on 2027-01-06. Owners control it under Organization settings > Artifacts.",
       "cost": "Counts against the plan's usage limits; longer animations use more.",
       "exactText": true,
       "reproducible": true,
       "status": "beta",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://support.claude.com/en/articles/17454997",
-      "notes": "Built as code from the Motion template, so a word or a number can change without regenerating the rest. Resolution and maximum length are not published."
+      "notes": "Built as code from the Motion template, so a word or a number can change without regenerating the rest. Animations run up to five minutes when you add your own video. Exports leave out the AI voiceover in the EU and EEA."
     },
     {
       "id": "artifact-html-motion",
@@ -60,14 +60,14 @@
         "realistic-footage"
       ],
       "howFromClaude": "Ask for an HTML artifact animated with CSS or GSAP. Render it to MP4 with HyperFrames, or capture it with a screen recorder.",
-      "access": "Free, Pro, Max, Team and Enterprise all include artifacts.",
+      "access": "Free, Pro, Max, Ultra, Team and Enterprise all include artifacts.",
       "cost": "Plan usage only.",
       "exactText": true,
       "reproducible": true,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
-      "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+      "checkedOn": "2026-12-29",
+      "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
       "notes": "The page is the source and the video is a render of it. The route for anyone without Team or Enterprise."
     },
     {
@@ -95,7 +95,7 @@
       "reproducible": true,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://github.com/heygen-com/hyperframes",
       "notes": "Plain HTML is the easiest format for an agent to write. In zhuyansen/awesome-claude-video-skills' test of 16 skills, it took 23.5 minutes on a 15-second brief, the slowest."
     },
@@ -124,7 +124,7 @@
       "reproducible": true,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://github.com/remotion-dev/skills",
       "notes": "React components with props, so one template renders many personalised versions. Licence: remotion-dev/remotion LICENSE.md."
     },
@@ -150,7 +150,7 @@
       "reproducible": true,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://github.com/ManimCommunity/manim",
       "notes": "Manim Community is the maintained fork of 3b1b/manim. Motion Canvas: github.com/motion-canvas/motion-canvas."
     },
@@ -180,7 +180,7 @@
       "reproducible": true,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://github.com/WyattBlue/auto-editor",
       "notes": "Cutting and captioning only. For transcript-based editing in an app use Descript; for dubbing use ElevenLabs. Kits that wrap this route: nateherkai/herk-edit-kit, pireel/pireel (AGPL-3.0)."
     },
@@ -206,7 +206,7 @@
       "reproducible": false,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://github.com/latent-spaces/brag",
       "notes": "Real UI earns more trust than generated UI. Record first, then add titles in code."
     },
@@ -225,16 +225,16 @@
       "notFor": [
         "exact-on-screen-text"
       ],
-      "howFromClaude": "Add the official regional remote MCP connector, connect with OAuth, and confirm the requested settings before paid generation.",
-      "access": "Kling account in the matching region; account access and available models vary.",
-      "cost": "Paid personal-workspace credits; free off-peak generation and bonus credits are not available through MCP, according to Kling's guide.",
+      "howFromClaude": "In Claude, open Customize > Connectors and add https://kling.ai/mcp, then sign in with your Kling account. Kling also publishes a Claude plugin. Install one of them, not both.",
+      "access": "Kling account. Team workspaces are not supported yet.",
+      "cost": "Paid credits from a personal workspace, at the same rates as Kling's own site. Off-peak free generation and bonus credits do not work through MCP.",
       "exactText": false,
       "reproducible": false,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-11-14",
+      "checkedOn": "2026-12-29",
       "url": "https://kling.ai/app/mcp/guide",
-      "notes": "Official plugin endpoints are https://kling.ai/mcp/plugin (Global) and https://klingai.com/mcp/plugin (China). Regional accounts, credits and tasks are separate. This entry describes the hosted service; public plugin repositories contain clients and Skills, not the server source. No generation was tested for this submission."
+      "notes": "The guide lists text, image and reference to video, motion control and reusable elements. This entry describes the hosted service; public plugin repositories contain clients and skills, not the server source. We have not tested a generation."
     },
     {
       "id": "higgsfield-mcp",
@@ -252,16 +252,16 @@
       "notFor": [
         "exact-on-screen-text"
       ],
-      "howFromClaude": "Add the connector at mcp.higgsfield.ai and approve it once; Claude picks a model and submits each generation.",
-      "access": "Higgsfield account. Higgsfield's own post lists Veo 3.1, Kling 3.0, Seedance 2.0, Wan and MiniMax Hailuo, up to 4K and about 15 seconds per clip.",
-      "cost": "Higgsfield credits, billed separately from Claude.",
+      "howFromClaude": "In claude.ai or Claude Desktop, add https://mcp.higgsfield.ai/mcp as a custom connector and sign in. For Claude Code, Higgsfield recommends its CLI and skills.",
+      "access": "Higgsfield account. Claude's Free plan allows one custom connector. Eligible new users can start a 3-day trial that needs a card and renews into a paid plan unless cancelled.",
+      "cost": "Higgsfield credits, billed separately from Claude. Higgsfield lists a 10-second Seedance 2.5 clip at 70 credits in 720p and 160 in 1080p.",
       "exactText": false,
       "reproducible": false,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://higgsfield.ai/blog/Generate-AI-Videos-From-Claude-with-Higgsfield-MCP",
-      "notes": "One connector reaching many frontier models. The model list is Higgsfield's own claim; it may lag model shutdowns such as Veo 3.1 on the Gemini API."
+      "notes": "One connector reaching many models; Higgsfield says more than 40. Ask Claude to show the credit cost before it generates."
     },
     {
       "id": "heygen-mcp",
@@ -279,14 +279,14 @@
       "notFor": [
         "cinematic-footage"
       ],
-      "howFromClaude": "Avatar videos through the HeyGen connector. The hosted HyperFrames MCP composes and renders from claude.ai; from Claude Code its compose and render tools are disabled, so use the local skill.",
+      "howFromClaude": "Avatar videos through the HeyGen connector. From Claude Code, use the local HyperFrames skill for coded video.",
       "access": "HeyGen account; check the current plan limits on HeyGen's pricing page.",
       "cost": "HeyGen plan or credits.",
       "exactText": true,
       "reproducible": false,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://www.heygen.com/blog/generate-ai-videos-with-claude",
       "notes": "Any avatar of a real person needs that person's consent."
     },
@@ -318,9 +318,9 @@
       "reproducible": false,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://elevenlabs.io/blog/introducing-voice-music-image-and-video-generation-in-the-elevenlabs-mcp",
-      "notes": "The audio layer for every other route: voiceover, translated dubs that keep the speaker's voice, music and effects. The older local repo elevenlabs/elevenlabs-mcp is archived; use the hosted connector."
+      "notes": "The audio layer for every other route: voiceover, dubs that keep the speaker's voice, music and effects. It also generates images and video. The older local repo elevenlabs/elevenlabs-mcp is archived; use the hosted connector."
     },
     {
       "id": "descript-mcp",
@@ -342,16 +342,16 @@
       "notFor": [
         "new-footage"
       ],
-      "howFromClaude": "Connect the Descript MCP and ask for imports and edits. Exports of media files are manual in Descript for now.",
-      "access": "Any paid Descript plan.",
-      "cost": "Draws on the plan's AI credits and media minutes.",
+      "howFromClaude": "Connect the Descript MCP and ask for imports, edits and transcripts. To get a video file, have it publish to a Descript web link, or export in the app.",
+      "access": "Descript account; check your plan's media minutes and AI credits.",
+      "cost": "Imports use media minutes. AI edits can use AI credits.",
       "exactText": true,
       "reproducible": false,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
-      "url": "https://www.descript.com/api",
-      "notes": "The route when the edit is about what people said. The API exports transcripts, timelines and share links, not media files."
+      "checkedOn": "2026-12-29",
+      "url": "https://help.descript.com/api-and-mcp/mcp",
+      "notes": "The route when the edit is about what people said. A finished file cannot be downloaded without publishing it first."
     },
     {
       "id": "openart-mcp",
@@ -375,7 +375,7 @@
       "reproducible": false,
       "status": "live",
       "evidence": "unverified",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://openart.ai",
       "notes": "Useful when the job starts from a still you already like."
     },
@@ -402,13 +402,13 @@
         "long-form-cinematic"
       ],
       "howFromClaude": "Connect vidIQ. Its tools cover research (outliers, keywords), generation (video, b-roll, clips, voiceover, music) and publishing (YouTube upload, Instagram reels).",
-      "access": "vidIQ account; a YouTube or Instagram connection for publishing.",
+      "access": "vidIQ account; vidIQ says its MCP is on every plan, including Free. Publishing needs a YouTube or Instagram connection.",
       "cost": "vidIQ plan and balance.",
       "exactText": false,
       "reproducible": false,
       "status": "live",
       "evidence": "unverified",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://vidiq.com",
       "notes": "The one connector here that covers research, generation and upload. Every upload or publish is a human approval."
     },
@@ -434,7 +434,7 @@
       "reproducible": false,
       "status": "live",
       "evidence": "unverified",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://www.canva.com",
       "notes": "A last step when a brand kit and many aspect ratios matter more than custom motion."
     },
@@ -460,9 +460,9 @@
       "reproducible": true,
       "status": "live",
       "evidence": "unverified",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://help.figma.com/hc/en-us/articles/32132100833559",
-      "notes": "The guide documents the MCP server; motion authoring and video export are inferred from the server's tool list (get_motion_context, export_video) seen on 2026-10-20, not from a Figma help page."
+      "notes": "The guide documents the MCP server; motion authoring and video export are inferred from the server's tool list (get_motion_context, export_video), not from a Figma help page."
     },
     {
       "id": "runway-mcp",
@@ -480,16 +480,16 @@
       "notFor": [
         "exact-on-screen-text"
       ],
-      "howFromClaude": "Install the plugin from runwayml/runway-mcp-plugin and add a Runway API key.",
-      "access": "Runway API key.",
-      "cost": "Runway credits.",
+      "howFromClaude": "Add https://mcp.runwayml.com/mcp as a remote MCP server and sign in with Runway. The packaged plugin targets Cursor and Grok.",
+      "access": "Runway account; sign in through the browser. No API key.",
+      "cost": "Credits from your Runway plan.",
       "exactText": false,
       "reproducible": false,
       "status": "community",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://github.com/runwayml/runway-mcp-plugin",
-      "notes": "Published under the runwayml organisation, but young. Read its README before relying on it."
+      "notes": "Runway's own hosted server, published under the runwayml organisation."
     },
     {
       "id": "comfyui-mcp",
@@ -515,7 +515,7 @@
       "reproducible": true,
       "status": "community",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://github.com/artokun/comfyui-mcp",
       "notes": "Brings the local family into chat. Alternative: ATH-MaaS/Pixelle-MCP."
     },
@@ -535,43 +535,36 @@
       "notFor": [
         "exact-on-screen-text"
       ],
-      "howFromClaude": "Claude Code calls the Interactions API (client.interactions.create, model gemini-omni-1.1-flash). Output arrives inline as base64 by default; for files over 4 MB request delivery 'uri', then poll files.get until state is ACTIVE and download.",
+      "howFromClaude": "Claude Code calls the Interactions API (client.interactions.create, model gemini-omni-1.2-flash). Output arrives inline as base64 by default; for files over 4 MB request delivery 'uri', then poll files.get until state is ACTIVE and download.",
       "access": "Google AI Studio key on the paid tier.",
-      "cost": "About $0.10 per second of 720p output; 1080p and 4K bill higher. Google's pricing page, read 2026-10-20.",
+      "cost": "About $0.07 per second at 720p, $0.02 at 360p, $0.10 at 1080p and $0.21 at 4K. Google's pricing page, read 2026-12-29.",
       "exactText": false,
       "reproducible": false,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://ai.google.dev/gemini-api/docs/omni",
-      "notes": "Google's recommended successor to Veo 3.1 on the Gemini API. 360p to 4K (1080p and 4K are upscaled), 16:9 or 9:16; extensions add 3 to 10 s up to 40 s total. gemini-omni-flash-preview shuts down on 2026-10-22. Price: ai.google.dev/gemini-api/docs/pricing."
+      "notes": "Google's replacement for Veo 3.1 on the Gemini API. Clips of 3 to 15 s with audio; 1080p and 4K are upscaled. Extensions add 3 to 10 s each, up to 30 s in total. Requests to gemini-omni-1.1-flash now route to 1.2. Price: ai.google.dev/gemini-api/docs/pricing."
     },
     {
       "id": "veo-3-1",
       "family": "api",
-      "name": "Veo 3.1",
-      "operations": [
-        "generate-footage",
-        "audio"
-      ],
-      "makes": [
-        "realistic-footage",
-        "native-audio",
-        "cinematic-shot"
-      ],
+      "name": "Veo 3.1 (Gemini API previews)",
+      "operations": [],
+      "makes": [],
       "notFor": [
         "exact-on-screen-text",
         "new-gemini-api-integrations"
       ],
-      "howFromClaude": "Do not start a new Gemini API integration on Veo 3.1. Use gemini-omni-api, or the GA Veo models on Google's Gemini Enterprise Agent Platform.",
-      "access": "Gemini API IDs veo-3.1-generate-preview, veo-3.1-fast-generate-preview and veo-3.1-lite-generate-preview shut down on 2026-10-22.",
-      "cost": "Until shutdown: $0.40/s at 720p and 1080p, $0.60/s at 4K; Fast $0.10 to $0.30/s; Lite $0.05 to $0.08/s.",
+      "howFromClaude": "Do not build on these IDs. Use gemini-omni-api, or the GA Veo models on Google's Gemini Enterprise Agent Platform.",
+      "access": "None. veo-3.1-generate-preview, veo-3.1-fast-generate-preview and veo-3.1-lite-generate-preview shut down on 2026-10-22.",
+      "cost": "n/a",
       "exactText": false,
       "reproducible": false,
-      "status": "retiring",
+      "status": "dead",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
-      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "checkedOn": "2026-12-29",
+      "url": "https://ai.google.dev/gemini-api/docs/deprecations",
       "notes": "Listed because most Veo tutorials online still use these IDs. Google's Veo 3.1 prompting guide still teaches the shot structure well."
     },
     {
@@ -591,16 +584,16 @@
       "notFor": [
         "exact-on-screen-text"
       ],
-      "howFromClaude": "Claude Code calls the xAI API with grok-imagine-video-1.5 (native 1080p) or grok-imagine-video (720p, supports edit and extend).",
+      "howFromClaude": "Claude Code calls the xAI API with grok-imagine-video-1.5 (native 1080p, references, voices), grok-imagine-video-1.5-lite (cheapest) or grok-imagine-video (720p, edit and extend).",
       "access": "xAI API key.",
-      "cost": "Not listed on the capability page; see xAI's models page.",
+      "cost": "Per second at 720p: $0.14 on 1.5, $0.03 on 1.5-lite, $0.07 on grok-imagine-video. At 1080p: $0.25 on 1.5 and $0.14 on 1.5-lite. Provider page, read 2026-12-29.",
       "exactText": false,
       "reproducible": false,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://docs.x.ai/developers/model-capabilities/video/overview",
-      "notes": "Clips run 1 to 15 seconds. Only the 720p model edits a source clip (up to 8.7 s) or extends one by 2 to 10 s."
+      "notes": "Clips run 1 to 15 seconds with audio. Only grok-imagine-video edits a source clip (up to 8.7 s) or extends one by 2 to 10 s."
     },
     {
       "id": "other-model-apis",
@@ -625,7 +618,7 @@
       "reproducible": false,
       "status": "live",
       "evidence": "third-party",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://github.com/Anil-matcha/awesome-ai-video-models",
       "notes": "Not yet split into one row per provider. Anil-matcha/awesome-ai-video-models keeps the priced comparison; it is maintained by an aggregator vendor."
     },
@@ -645,7 +638,7 @@
       "reproducible": false,
       "status": "dead",
       "evidence": "third-party",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://techcrunch.com/2026/03/29/soras-shutdown-could-be-a-reality-check-moment-for-ai-video/",
       "notes": "Listed so nobody follows an old Sora tutorial."
     },
@@ -672,9 +665,9 @@
       "reproducible": false,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://support.google.com/gemini/answer/16126339",
-      "notes": "Runs Gemini Omni. The fallback when you have no connector, API key or GPU."
+      "notes": "Runs Gemini Omni 1.2 Flash. Clips are 3 to 10 seconds, or up to 15 with AI Ultra. The fallback when you have no connector, API key or GPU."
     },
     {
       "id": "google-flow",
@@ -697,7 +690,7 @@
       "reproducible": false,
       "status": "live",
       "evidence": "unverified",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://flow.google.com/",
       "notes": "Google's filmmaking workspace. The public page shows little beyond a sign-in, so plan details are unconfirmed."
     },
@@ -725,7 +718,7 @@
       "reproducible": false,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://lumalabs.ai/news/ray3_14",
       "notes": "Native 1080p; Modify Video handles clips up to 18 seconds. Ray3.14 does not support character references."
     },
@@ -752,8 +745,8 @@
       "reproducible": false,
       "status": "live",
       "evidence": "unverified",
-      "checkedOn": "2026-10-20",
-      "url": "https://runwayml.com/",
+      "checkedOn": "2026-12-29",
+      "url": "https://runway.com/",
       "notes": "Same models as the Runway MCP route, with the app's editing controls."
     },
     {
@@ -773,14 +766,14 @@
       ],
       "howFromClaude": "Claude writes the image prompt and motion notes; animate the image in Midjourney.",
       "access": "Midjourney subscription.",
-      "cost": "Midjourney plan.",
+      "cost": "GPU time from the plan. All plans generate video in Fast mode; HD needs Standard, Pro or Mega.",
       "exactText": false,
       "reproducible": false,
       "status": "live",
-      "evidence": "unverified",
-      "checkedOn": "2026-10-20",
+      "evidence": "documented",
+      "checkedOn": "2026-12-29",
       "url": "https://docs.midjourney.com/hc/en-us/articles/37460773864589-Video",
-      "notes": "Animates Midjourney images. Its docs page returned 403 to our checker, so details are unconfirmed."
+      "notes": "Turns one image into a 5-second clip that you can extend. Accepts an end frame and can loop."
     },
     {
       "id": "pika",
@@ -803,9 +796,9 @@
       "reproducible": false,
       "status": "live",
       "evidence": "unverified",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://pika.art/",
-      "notes": "Creator-facing generator focused on short clips and effects."
+      "notes": "Creator-facing generator focused on short clips and effects. Its site now also lists a Pika MCP and a Claude integration, which we have not checked."
     },
     {
       "id": "ltx-studio",
@@ -830,7 +823,7 @@
       "reproducible": false,
       "status": "live",
       "evidence": "unverified",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://ltx.io/studio",
       "notes": "A production workspace, separate from running the open LTX-Video weights yourself."
     },
@@ -854,12 +847,12 @@
       ],
       "howFromClaude": "Claude writes the cut list, captions and narration script; finish the edit in the app.",
       "access": "CapCut or Captions account.",
-      "cost": "Each app's plan.",
+      "cost": "Each app's plan. Captions says export needs a subscription.",
       "exactText": true,
       "reproducible": false,
       "status": "live",
       "evidence": "unverified",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://captions.ai/",
       "notes": "Where most short-form creators finish today. CapCut: capcut.com. No Claude integration is established for either."
     },
@@ -885,7 +878,7 @@
       "reproducible": true,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://github.com/Wan-Video/Wan2.2",
       "notes": "The realistic-footage route with fixed seeds and no per-second bill. Reruns match only with the same checkpoint, settings and hardware."
     },
@@ -913,9 +906,9 @@
       "reproducible": false,
       "status": "live",
       "evidence": "third-party",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-      "notes": "In zhuyansen/awesome-claude-video-skills' 16-skill test, explainroo finished a film with sound fastest (about two minutes) and onetake held one idea across the cut. Fast output tends toward the default look."
+      "notes": "In zhuyansen/awesome-claude-video-skills' 16-skill test, explainroo finished a film with sound fastest (2.0 minutes) and onetake was picked for one idea running through the film. Fast output tends toward the default look."
     },
     {
       "id": "postiz",
@@ -937,7 +930,7 @@
       "reproducible": false,
       "status": "live",
       "evidence": "documented",
-      "checkedOn": "2026-10-20",
+      "checkedOn": "2026-12-29",
       "url": "https://github.com/gitroomhq/postiz-app",
       "notes": "Posts through each platform's official API rather than browser automation."
     }
