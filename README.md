@@ -7,7 +7,7 @@
 The ways to make video with Claude, mapped: native features, MCP connectors, model APIs, apps, open-weight models and full pipelines. Each route says what it costs, what plan it needs, what it can't do, and how sure we are.
 
 <!-- generated:counts -->
-32 usable routes across 7 families (21 confirmed on the provider's own page), 22 linked resources, verified 2026-10-20.
+32 usable routes across 7 families (22 confirmed on the provider's own page), 22 linked resources, verified 2026-12-29.
 <!-- /generated:counts -->
 
 Other lists catalogue tools. This one answers **"I need this video, which route do I take?"** and links to the deeper list for that route. Agents read the same answer from [`data/routes.json`](data/routes.json) or through the [`video-router`](skills/video-router/SKILL.md) skill.
@@ -33,7 +33,7 @@ Most videos need more than one. Mark every job that applies.
 - **Claude only, no other accounts:** HTML artifact + HyperFrames, Manim and FFmpeg are free and local. Remotion is free for individuals and companies of up to 3 employees.
 - **Claude Team or Enterprise:** add Claude Motion.
 - **A connector already authorised:** use it before paying for a second service.
-- **An API key and a budget:** Gemini Omni at about $0.10 per second of 720p, Grok Imagine, or the providers in [awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models).
+- **An API key and a budget:** Gemini Omni at about $0.07 per second of 720p, Grok Imagine, or the providers in [awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models).
 - **A GPU:** Wan 2.2 and the other open weights, with fixed seeds and no per-second bill.
 - **None of those, but you need footage:** Claude writes the shot brief and you run it in the Gemini app, Flow, Luma or Runway.
 
@@ -45,7 +45,7 @@ If the product exists, record it before generating anything that imitates it.
 
 ### Before you start
 
-- **Veo 3.1 on the Gemini API shuts down on 2026-10-22.** All three preview IDs go. New work uses `gemini-omni-1.1-flash`, or the GA Veo models on Google's Gemini Enterprise Agent Platform.
+- **Veo 3.1 is gone from the Gemini API.** All three preview IDs shut down on 2026-10-22. New work uses `gemini-omni-1.2-flash`, or the GA Veo models on Google's Gemini Enterprise Agent Platform.
 - **Sora is gone.** The app closed on 2026-04-26 and the API on 2026-09-24.
 
 ## All routes
@@ -57,8 +57,8 @@ Claude makes it with no third-party account: the output is code, rendered by Cla
 
 | Route | Makes | Exact text | Access | Status | Evidence |
 |---|---|---|---|---|---|
-| [Claude Motion](https://support.claude.com/en/articles/17454997) | explainer, animated-chart, product-walkthrough | yes | Beta on Team and Enterprise plans. On by default for Team; Enterprise owners turn it on under Organization settings > Artifacts. | beta | documented |
-| [Artifacts: animated HTML pages](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them) | explainer, animated-chart, interactive-demo, loop | yes | Free, Pro, Max, Team and Enterprise all include artifacts. | live | documented |
+| [Claude Motion](https://support.claude.com/en/articles/17454997) | explainer, animated-chart, product-walkthrough | yes | Team and Enterprise plans. On by default for Team; for most Enterprise organisations it turns on by default on 2027-01-06. Owners control it under Organization settings > Artifacts. | beta | documented |
+| [Artifacts: animated HTML pages](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) | explainer, animated-chart, interactive-demo, loop | yes | Free, Pro, Max, Ultra, Team and Enterprise all include artifacts. | live | documented |
 | [Claude Code + HyperFrames](https://github.com/heygen-com/hyperframes) | explainer, social-short, launch-video, captions, data-story | yes | Free, Apache-2.0, runs locally. | live | documented |
 | [Claude Code + Remotion](https://github.com/remotion-dev/skills) | explainer, social-short, data-driven-batch, captions, templated-series | yes | Free for individuals and for-profit companies with up to 3 employees; larger for-profits need a Remotion company licence. | live | documented |
 | [Claude Code + Manim or Motion Canvas](https://github.com/ManimCommunity/manim) | math-explainer, diagram-animation, code-walkthrough | yes | Free, MIT. | live | documented |
@@ -71,16 +71,16 @@ Claude calls a hosted service through an MCP connector. The service generates or
 
 | Route | Makes | Exact text | Access | Status | Evidence |
 |---|---|---|---|---|---|
-| [Kling AI official MCP](https://kling.ai/app/mcp/guide) | realistic-footage, cinematic-shot, image-to-video | no | Kling account in the matching region; account access and available models vary. | live | documented |
-| [Higgsfield MCP](https://higgsfield.ai/blog/Generate-AI-Videos-From-Claude-with-Higgsfield-MCP) | realistic-footage, cinematic-shot, image-to-video, ad-creative | no | Higgsfield account. Higgsfield's own post lists Veo 3.1, Kling 3.0, Seedance 2.0, Wan and MiniMax Hailuo, up to 4K and about 15 seconds per clip. | live | documented |
+| [Kling AI official MCP](https://kling.ai/app/mcp/guide) | realistic-footage, cinematic-shot, image-to-video | no | Kling account. Team workspaces are not supported yet. | live | documented |
+| [Higgsfield MCP](https://higgsfield.ai/blog/Generate-AI-Videos-From-Claude-with-Higgsfield-MCP) | realistic-footage, cinematic-shot, image-to-video, ad-creative | no | Higgsfield account. Claude's Free plan allows one custom connector. Eligible new users can start a 3-day trial that needs a card and renews into a paid plan unless cancelled. | live | documented |
 | [HeyGen MCP (avatars) and HyperFrames hosted MCP](https://www.heygen.com/blog/generate-ai-videos-with-claude) | talking-head, avatar-explainer, hosted-html-video | yes | HeyGen account; check the current plan limits on HeyGen's pricing page. | live | documented |
 | [ElevenLabs MCP (hosted)](https://elevenlabs.io/blog/introducing-voice-music-image-and-video-generation-in-the-elevenlabs-mcp) | narration, dubbing, music, sound-effects, lip-sync, transcript, image-to-video | yes | ElevenLabs account. | live | documented |
-| [Descript MCP and API](https://www.descript.com/api) | transcript-edit, filler-word-removal, studio-sound, captions, clips, translation-dub, rough-cut | yes | Any paid Descript plan. | live | documented |
+| [Descript MCP and API](https://help.descript.com/api-and-mcp/mcp) | transcript-edit, filler-word-removal, studio-sound, captions, clips, translation-dub, rough-cut | yes | Descript account; check your plan's media minutes and AI credits. | live | documented |
 | [OpenArt MCP](https://openart.ai) | image-to-video, short-clip, style-consistent-series | no | OpenArt account. | live | unverified |
-| [vidIQ MCP](https://vidiq.com) | clips-from-long-video, b-roll, voiceover, music, motion-graphics, thumbnail, youtube-upload | no | vidIQ account; a YouTube or Instagram connection for publishing. | live | unverified |
+| [vidIQ MCP](https://vidiq.com) | clips-from-long-video, b-roll, voiceover, music, motion-graphics, thumbnail, youtube-upload | no | vidIQ account; vidIQ says its MCP is on every plan, including Free. Publishing needs a YouTube or Instagram connection. | live | unverified |
 | [Canva MCP](https://www.canva.com) | branded-social-video, resize-to-formats, template-video | yes | Canva account. | live | unverified |
 | [Figma MCP (motion and video export)](https://help.figma.com/hc/en-us/articles/32132100833559) | ui-motion, prototype-video, design-system-animation | yes | Figma account with the MCP server enabled. Motion and export may need a paid seat; check Figma's plan page. | live | unverified |
-| [Runway MCP plugin](https://github.com/runwayml/runway-mcp-plugin) | realistic-footage, video-to-video, reference-consistent-shots | no | Runway API key. | community | documented |
+| [Runway MCP plugin](https://github.com/runwayml/runway-mcp-plugin) | realistic-footage, video-to-video, reference-consistent-shots | no | Runway account; sign in through the browser. No API key. | community | documented |
 | [ComfyUI MCP](https://github.com/artokun/comfyui-mcp) | open-model-video, custom-workflow, lip-sync, upscale | no | A ComfyUI instance on a capable GPU. | community | documented |
 
 ### Api
@@ -90,7 +90,7 @@ Claude Code writes the call to a model's API. You hold the key and pay per secon
 | Route | Makes | Exact text | Access | Status | Evidence |
 |---|---|---|---|---|---|
 | [Gemini Omni Flash via the Gemini API](https://ai.google.dev/gemini-api/docs/omni) | realistic-footage, native-audio, cinematic-shot | no | Google AI Studio key on the paid tier. | live | documented |
-| [Veo 3.1](https://ai.google.dev/gemini-api/docs/pricing) | realistic-footage, native-audio, cinematic-shot | no | Gemini API IDs veo-3.1-generate-preview, veo-3.1-fast-generate-preview and veo-3.1-lite-generate-preview shut down on 2026-10-22. | retiring | documented |
+| [Veo 3.1 (Gemini API previews)](https://ai.google.dev/gemini-api/docs/deprecations) | - | no | None. veo-3.1-generate-preview, veo-3.1-fast-generate-preview and veo-3.1-lite-generate-preview shut down on 2026-10-22. | dead | documented |
 | [Grok Imagine video (xAI API)](https://docs.x.ai/developers/model-capabilities/video/overview) | text-to-video, image-to-video, video-edit, video-extend | no | xAI API key. | live | documented |
 | [Kling, Seedance, Runway and Luma APIs (pointer)](https://github.com/Anil-matcha/awesome-ai-video-models) | realistic-footage, image-to-video, motion-heavy-shot, multi-reference | no | An account and key per provider, or one aggregator key. | live | third-party |
 | [Sora (OpenAI)](https://techcrunch.com/2026/03/29/soras-shutdown-could-be-a-reality-check-moment-for-ai-video/) | - | no | None. The app closed on 2026-04-26 and the Videos API and Sora 2 endpoints were retired on 2026-09-24. | dead | third-party |
@@ -104,8 +104,8 @@ No integration with Claude is established. Claude writes the shot brief and you 
 | [Gemini app video](https://support.google.com/gemini/answer/16126339) | realistic-footage, conversational-edit | no | Personal accounts need a Google AI plan; Workspace accounts need a qualifying licence; not for users under 18. Uploading video for edits is unavailable in the EEA, Switzerland, the UK and some US states. | live | documented |
 | [Google Flow](https://flow.google.com/) | cinematic-shot, multi-shot-scene | no | Google account with a qualifying Google AI plan; check Flow's page. | live | unverified |
 | [Luma Dream Machine (Ray3.14)](https://lumalabs.ai/news/ray3_14) | text-to-video, image-to-video, video-to-video, modify-video | no | Luma account. | live | documented |
-| [Runway app](https://runwayml.com/) | realistic-footage, video-to-video, reference-consistent-shots | no | Runway account. | live | unverified |
-| [Midjourney video](https://docs.midjourney.com/hc/en-us/articles/37460773864589-Video) | image-to-video, stylised-loop | no | Midjourney subscription. | live | unverified |
+| [Runway app](https://runway.com/) | realistic-footage, video-to-video, reference-consistent-shots | no | Runway account. | live | unverified |
+| [Midjourney video](https://docs.midjourney.com/hc/en-us/articles/37460773864589-Video) | image-to-video, stylised-loop | no | Midjourney subscription. | live | documented |
 | [Pika](https://pika.art/) | short-clip, effects | no | Pika account. | live | unverified |
 | [LTX Studio](https://ltx.io/studio) | storyboard, multi-shot-scene, pitch-video | no | LTX Studio account. | live | unverified |
 | [CapCut and Captions](https://captions.ai/) | captions, short-form-edit, narration, talking-head-finish | yes | CapCut or Captions account. | live | unverified |
